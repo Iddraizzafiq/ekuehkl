@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    background:#fdf8ef;
+}
+
+.login-page{
+    width:100%;
+    height:100vh;
+    display:flex;
+    overflow:hidden;
+}
+
+.left{
+    width:50%;
+    height:100vh;
+    overflow:hidden;
+}
+
+.login-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.right{
+    width:50%;
+    height:100vh;
+    background:#fdf8ef;
+    padding:60px 90px;
+    overflow-y:auto;
+}
+
+.logo{
+    color:#285c35;
+    margin-bottom:40px;
+}
+
+h1{
+    color:#5a321f;
+    font-weight:normal;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    color:#6b6680;
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.tabs{
+    display:flex;
+    gap:25px;
+    border-bottom:1px solid #ddd2ba;
+    margin-bottom:30px;
+}
+
+.tab{
+    background:none;
+    border:none;
+    padding:12px 5px;
+    font-size:20px;
+    font-weight:bold;
+    color:#6b6680;
+    cursor:pointer;
+}
+
+.tab.active{
+    color:#285c35;
+    border-bottom:2px solid #285c35;
+}
+
+.form-box{
+    display:none;
+}
+
+.form-box.active{
+    display:block;
+}
+
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#f1f1f4;
+    font-size:16px;
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    margin-top:25px;
+    border:none;
+    border-radius:8px;
+    background:#2f6842;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#255433;
+}
+
+.google-btn{
+    display:block;
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    background:#ffffff;
+    border:1px solid #dcdcdc;
+    border-radius:8px;
+    color:#444;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    text-align:center;
+    text-decoration:none;
+}
+
+.google-btn:hover{
+    background:#f5f5f5;
+    border:1px solid #bdbdbd;
+}
+
+.note{
+    text-align:center;
+    margin-top:20px;
+    font-size:15px;
+}
+
+.note a{
+    text-decoration:none;
+    color:#285c35;
+    font-weight:bold;
+}
+
+.password-note{
+    display:block;
+    margin-top:8px;
+    margin-bottom:15px;
+    font-size:13px;
+    color:#6f6a61;
+    line-height:1.4;
+}
+
+select{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#f1f1f4;
+    font-size:16px;
+    font-family:Georgia, serif;
+}
+
+.delivery-note{
+    display:block;
+    margin-top:8px;
+    margin-bottom:15px;
+    font-size:13px;
+    color:#6f6a61;
+    line-height:1.4;
+}
